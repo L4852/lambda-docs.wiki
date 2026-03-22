@@ -1,1 +1,1 @@
-Welcome to the lambda-docs wiki!
+Documentation wiki for Lambda, a robot arm built on Arctos v2.9.7 (Open Loop) by Arctos Robotics.
